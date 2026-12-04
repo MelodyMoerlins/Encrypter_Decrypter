@@ -1,4 +1,6 @@
 import tkinter as tk
+import encrypt as e
+import decrypt as d
 
 def on_click():
     print("Test")
@@ -6,11 +8,13 @@ def on_click():
 def encrypt():
     #will be moved to encrypt.py
     text_content = input.get("1.0", "end-1c")
+    text_content = e.encrypt(text_content,1,1)
     output.config(text=text_content)
     return
 
 def decrypt():
     text_content = input.get("1.0", "end-1c")
+    text_content = d.decrypt(text_content,1,1)
     output.config(text=text_content)
     return
 
