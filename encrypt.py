@@ -9,9 +9,11 @@ def fshift(text,shift):
         start = int(ord(letter))
         new = start + shift
 
-        while new > ord('~'):
-            new = new - ord('~') - 2
+        # while new > ord('~'):
+        #     new = new - ord('~') - 2
         
+        new = ((new - 32) % 95) + 32
+
         newchar = chr(new)
         result = result + newchar
     return result

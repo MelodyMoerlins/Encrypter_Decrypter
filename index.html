@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Encrypt/Decrypt</title>
+    <link rel="stylesheet" href="style.css"><link rel="stylesheet" href="https://pyscript.net/releases/2026.7.3/core.css" />
+    <script type="module" src="https://pyscript.net/releases/2026.7.3/core.js"></script>
+    <script src="main.js"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <br>
+        <h1>Encrypt & Decrypt</h1>
+    </header>
+    
+    <!-- Input -->
+    <div>
+        <textarea name="" id="input_box" class="textbox"></textarea>
+        <br>
+        <button onclick="paste()">Paste</button>
+        <br>
+        <div>
+            <input type="number" name="" id="shift" value="1">
+            <input type="number" name="" id="reorder" value="1">
+        </div>
+    </div>
+
+
+    <!-- Buttons -->
+    <br>
+    <div>
+        <button id="encrypt">Encrypt</button>
+        <button id="decrypt">Decrypt</button>
+    </div>
+    <br>
+    <!-- Output -->
+    <div>
+        <textarea name="" id="output_box" class="textbox"></textarea>
+        <br>
+        <button onclick="copy()">Copy</button>
+    </div>
+
+    <!-- PYSCRIPT -->
+    <div id="script_id">    
+        <script type="py" src="./web.py" config="./pyscript.json" ></script>
+    </div>
+</body>
+</html>

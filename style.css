@@ -1,0 +1,50 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: lightblue;
+}
+
+header{
+    width: 100vw;
+    height: 75px;
+    background-color: rgb(113, 163, 180);
+    margin-bottom: 50px;
+}
+
+h1{
+    margin: 0;
+    font-family:'Lucida Handwriting';
+    text-align: center;
+}
+
+div{
+    justify-self: center;
+}
+
+.textbox{
+    width: 75vw;
+    height: 200px;
+    border-color: cornflowerblue;
+    color: black;
+    padding: 10px;
+    font-size: 15px;
+}
+
+input{
+    width: 30px;
+}
+
+button{
+    border-color: cornflowerblue;
+    border-radius: 4px;
+    background-color: lightblue;
+}
+
+button:active{
+    background-color: gray;
+}
+
+#script_id{
+    visibility: none;
+    
+}

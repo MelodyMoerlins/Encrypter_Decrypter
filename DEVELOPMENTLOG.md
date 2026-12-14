@@ -27,3 +27,9 @@
 
 - Tested app
 - Built README.md
+
+## Week 14 - Web Applications
+
+- Research Flask
+- Created `Index.html` and `style.css`
+- Began on basic layout for webpage version of tool
